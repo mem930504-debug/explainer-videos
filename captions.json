@@ -436,5 +436,23 @@
   "yt_desc": "The eigenvalues of a triangular matrix are just its diagonal entries. See why with one 3x3 example.\n\n#shorts #linearalgebra #eigenvalues #triangularmatrix #matrix #math #maths #engineering",
   "title": "Eigenvalues of a triangular matrix",
   "comment": "#linearalgebra #eigenvalues #triangularmatrix #matrix"
+ },
+ "2026-12-01_hair-dryer.mp4": {
+  "ig": "How a hair dryer works\n\nHow does a hair dryer make a hot blast in a second? A fan pushes air past a glowing wire, and the moving air sweeps the water off your hair.\n\n#hairdryer #electricity #physics #evaporation #howitworks #science #heat #learnoninstagram",
+  "yt_desc": "How does a hair dryer make a hot blast in a second? A fan pushes air past a glowing wire, and the moving air sweeps the water off your hair.\n\n#shorts #hairdryer #electricity #physics #evaporation #howitworks #science #heat",
+  "title": "How a hair dryer works",
+  "comment": "#hairdryer #electricity #physics #evaporation"
+ },
+ "2026-12-01_camera-sensor-color.mp4": {
+  "ig": "How a phone camera sees colour\n\nA camera sensor can't see colour. So how does your phone take colour photos? Tiny red, green and blue filters, plus a smart guess.\n\n#camera #camerasensor #bayerfilter #photography #technology #howitworks #science #learnoninstagram",
+  "yt_desc": "A camera sensor can't see colour. So how does your phone take colour photos? Tiny red, green and blue filters, plus a smart guess.\n\n#shorts #camera #camerasensor #bayerfilter #photography #technology #howitworks #science",
+  "title": "How a phone camera sees colour",
+  "comment": "#camera #camerasensor #bayerfilter #photography"
+ },
+ "2026-12-01_eigenvalues-a-squared-inverse.mp4": {
+  "ig": "Eigenvalues of A squared and A inverse\n\nIf A has eigenvalue λ, then A² has λ² and A⁻¹ has 1/λ, with the same eigenvectors. See the proof and a 2x2 example.\n\n#linearalgebra #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "If A has eigenvalue λ, then A² has λ² and A⁻¹ has 1/λ, with the same eigenvectors. See the proof and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #engineering",
+  "title": "Eigenvalues of A squared and A inverse",
+  "comment": "#linearalgebra #eigenvalues #matrix #math"
  }
 }
