@@ -454,5 +454,23 @@
   "yt_desc": "If A has eigenvalue λ, then A² has λ² and A⁻¹ has 1/λ, with the same eigenvectors. See the proof and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #engineering",
   "title": "Eigenvalues of A squared and A inverse",
   "comment": "#linearalgebra #eigenvalues #matrix #math"
+ },
+ "2026-12-02_compass.mp4": {
+  "ig": "How a compass finds north\n\nHow does a compass always find north? Earth's liquid iron core makes a giant magnetic field, and the needle is a small magnet that lines up with it.\n\n#compass #magnetism #earthsmagneticfield #physics #howitworks #science #geography #learnoninstagram",
+  "yt_desc": "How does a compass always find north? Earth's liquid iron core makes a giant magnetic field, and the needle is a small magnet that lines up with it.\n\n#shorts #compass #magnetism #earthsmagneticfield #physics #howitworks #science #geography",
+  "title": "How a compass finds north",
+  "comment": "#compass #magnetism #earthsmagneticfield #physics"
+ },
+ "2026-12-02_snow-white.mp4": {
+  "ig": "Why snow is white\n\nSnow is made of clear ice, so why is it white? Countless tiny crystal faces scatter every colour of light equally.\n\n#snow #light #physics #optics #winter #howitworks #science #learnoninstagram",
+  "yt_desc": "Snow is made of clear ice, so why is it white? Countless tiny crystal faces scatter every colour of light equally.\n\n#shorts #snow #light #physics #optics #winter #howitworks #science",
+  "title": "Why snow is white",
+  "comment": "#snow #light #physics #optics"
+ },
+ "2026-12-02_eigenvalue-shift.mp4": {
+  "ig": "Eigenvalues of A plus cI\n\nAdd c times the identity to a matrix and every eigenvalue shifts by c, while the eigenvectors stay the same. See the proof and a 2x2 example.\n\n#linearalgebra #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Add c times the identity to a matrix and every eigenvalue shifts by c, while the eigenvectors stay the same. See the proof and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #engineering",
+  "title": "Eigenvalues of A plus cI",
+  "comment": "#linearalgebra #eigenvalues #matrix #math"
  }
 }
