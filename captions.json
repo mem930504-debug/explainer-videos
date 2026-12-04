@@ -472,5 +472,23 @@
   "yt_desc": "Add c times the identity to a matrix and every eigenvalue shifts by c, while the eigenvectors stay the same. See the proof and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #engineering",
   "title": "Eigenvalues of A plus cI",
   "comment": "#linearalgebra #eigenvalues #matrix #math"
+ },
+ "2026-12-03_toaster.mp4": {
+  "ig": "How a toaster makes toast\n\nHow does a toaster turn bread into toast? Glowing nichrome wires give off infrared light that browns the surface through the Maillard reaction, then a timer and spring pop it up.\n\n#toaster #infrared #maillardreaction #electricity #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "How does a toaster turn bread into toast? Glowing nichrome wires give off infrared light that browns the surface through the Maillard reaction, then a timer and spring pop it up.\n\n#shorts #toaster #infrared #maillardreaction #electricity #physics #howitworks #science",
+  "title": "How a toaster makes toast",
+  "comment": "#toaster #infrared #maillardreaction #electricity"
+ },
+ "2026-12-03_static-shock.mp4": {
+  "ig": "Why door handles zap you\n\nWhy do you get a zap from a door handle? Rubbing moves electrons, insulators trap the charge, and dry air keeps it there until it jumps as a tiny spark.\n\n#staticelectricity #electricity #physics #spark #winter #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do you get a zap from a door handle? Rubbing moves electrons, insulators trap the charge, and dry air keeps it there until it jumps as a tiny spark.\n\n#shorts #staticelectricity #electricity #physics #spark #winter #howitworks #science",
+  "title": "Why door handles zap you",
+  "comment": "#staticelectricity #electricity #physics #spark"
+ },
+ "2026-12-03_projection-eigenvalues.mp4": {
+  "ig": "Projection matrix eigenvalues\n\nWhy can a projection matrix only have eigenvalues 0 and 1? Because P² = P gives λ² = λ. See the geometry and a 2x2 example.\n\n#linearalgebra #eigenvalues #projection #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why can a projection matrix only have eigenvalues 0 and 1? Because P² = P gives λ² = λ. See the geometry and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #projection #matrix #math #maths #engineering",
+  "title": "Projection matrix eigenvalues",
+  "comment": "#linearalgebra #eigenvalues #projection #matrix"
  }
 }
