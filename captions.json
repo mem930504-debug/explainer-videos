@@ -490,5 +490,23 @@
   "yt_desc": "Why can a projection matrix only have eigenvalues 0 and 1? Because P² = P gives λ² = λ. See the geometry and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #projection #matrix #math #maths #engineering",
   "title": "Projection matrix eigenvalues",
   "comment": "#linearalgebra #eigenvalues #projection #matrix"
+ },
+ "2026-12-04_bicycle-upright.mp4": {
+  "ig": "Why a bicycle stays upright\n\nWhy doesn't a bicycle fall over, even with no rider? Steering into the lean puts the wheels back under the weight, and the trail of the front fork does it automatically.\n\n#bicycle #physics #balance #engineering #gyroscope #howitworks #science #learnoninstagram",
+  "yt_desc": "Why doesn't a bicycle fall over, even with no rider? Steering into the lean puts the wheels back under the weight, and the trail of the front fork does it automatically.\n\n#shorts #bicycle #physics #balance #engineering #gyroscope #howitworks #science",
+  "title": "Why a bicycle stays upright",
+  "comment": "#bicycle #physics #balance #engineering"
+ },
+ "2026-12-04_why-we-blink.mp4": {
+  "ig": "Why we blink so much\n\nWhy do we blink about 15,000 times a day? Each blink spreads a three-layer tear film, cleans the eye, and your brain hides the gap.\n\n#blinking #eyes #biology #health #anatomy #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do we blink about 15,000 times a day? Each blink spreads a three-layer tear film, cleans the eye, and your brain hides the gap.\n\n#shorts #blinking #eyes #biology #health #anatomy #howitworks #science",
+  "title": "Why we blink so much",
+  "comment": "#blinking #eyes #biology #health"
+ },
+ "2026-12-04_eigen-trace-det.mp4": {
+  "ig": "Eigenvalues from trace and determinant\n\nFind the eigenvalues of a 2x2 matrix without a long calculation: λ² − trace·λ + det = 0. Worked example with A = [[4,1],[2,3]].\n\n#linearalgebra #eigenvalues #trace #determinant #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Find the eigenvalues of a 2x2 matrix without a long calculation: λ² − trace·λ + det = 0. Worked example with A = [[4,1],[2,3]].\n\n#shorts #linearalgebra #eigenvalues #trace #determinant #matrix #math #maths #engineering",
+  "title": "Eigenvalues from trace and determinant",
+  "comment": "#linearalgebra #eigenvalues #trace #determinant"
  }
 }
