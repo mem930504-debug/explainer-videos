@@ -508,5 +508,23 @@
   "yt_desc": "Find the eigenvalues of a 2x2 matrix without a long calculation: λ² − trace·λ + det = 0. Worked example with A = [[4,1],[2,3]].\n\n#shorts #linearalgebra #eigenvalues #trace #determinant #matrix #math #maths #engineering",
   "title": "Eigenvalues from trace and determinant",
   "comment": "#linearalgebra #eigenvalues #trace #determinant"
+ },
+ "2026-12-05_bathroom-scale.mp4": {
+  "ig": "How a bathroom scale weighs you\n\nHow does a bathroom scale weigh you? A bending metal bar, a zigzag strain gauge and a Wheatstone bridge turn your weight into a voltage, then a number.\n\n#bathroomscale #physics #electronics #engineering #straingauge #howitworks #science #learnoninstagram",
+  "yt_desc": "How does a bathroom scale weigh you? A bending metal bar, a zigzag strain gauge and a Wheatstone bridge turn your weight into a voltage, then a number.\n\n#shorts #bathroomscale #physics #electronics #engineering #straingauge #howitworks #science",
+  "title": "How a bathroom scale weighs you",
+  "comment": "#bathroomscale #physics #electronics #engineering"
+ },
+ "2026-12-05_sneeze.mp4": {
+  "ig": "Why we sneeze\n\nWhy do we sneeze? Nerve endings in your nose warn the brainstem, which fires a chain of muscles in order and blasts the irritant out.\n\n#sneeze #biology #anatomy #health #brain #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do we sneeze? Nerve endings in your nose warn the brainstem, which fires a chain of muscles in order and blasts the irritant out.\n\n#shorts #sneeze #biology #anatomy #health #brain #howitworks #science",
+  "title": "Why we sneeze",
+  "comment": "#sneeze #biology #anatomy #health"
+ },
+ "2026-12-05_det-product.mp4": {
+  "ig": "Why det(AB) = det A times det B\n\nWhy does det(AB) = det A · det B? Determinants are area stretch factors, and doing two maps in a row multiplies the stretches. Worked example included.\n\n#linearalgebra #determinant #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why does det(AB) = det A · det B? Determinants are area stretch factors, and doing two maps in a row multiplies the stretches. Worked example included.\n\n#shorts #linearalgebra #determinant #matrix #math #maths #engineering",
+  "title": "Why det(AB) = det A times det B",
+  "comment": "#linearalgebra #determinant #matrix #math"
  }
 }
