@@ -526,5 +526,23 @@
   "yt_desc": "Why does det(AB) = det A · det B? Determinants are area stretch factors, and doing two maps in a row multiplies the stretches. Worked example included.\n\n#shorts #linearalgebra #determinant #matrix #math #maths #engineering",
   "title": "Why det(AB) = det A times det B",
   "comment": "#linearalgebra #determinant #matrix #math"
+ },
+ "2026-12-06_why-we-get-dizzy.mp4": {
+  "ig": "Why spinning makes you dizzy\n\nWhy do you feel dizzy after spinning? Fluid in the semicircular canals of your inner ear keeps swirling after you stop, so your ears say you're still spinning while your eyes say you're not.\n\n#dizzy #innerear #biology #anatomy #brain #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do you feel dizzy after spinning? Fluid in the semicircular canals of your inner ear keeps swirling after you stop, so your ears say you're still spinning while your eyes say you're not.\n\n#shorts #dizzy #innerear #biology #anatomy #brain #howitworks #science",
+  "title": "Why spinning makes you dizzy",
+  "comment": "#dizzy #innerear #biology #anatomy"
+ },
+ "2026-12-06_camera-flash.mp4": {
+  "ig": "How a camera flash works\n\nHow does a camera flash light up a room for 1/1000 of a second? A capacitor charges slowly, then a trigger pulse opens a path through xenon gas and dumps all the energy as light.\n\n#cameraflash #xenon #capacitor #physics #electronics #howitworks #science #learnoninstagram",
+  "yt_desc": "How does a camera flash light up a room for 1/1000 of a second? A capacitor charges slowly, then a trigger pulse opens a path through xenon gas and dumps all the energy as light.\n\n#shorts #cameraflash #xenon #capacitor #physics #electronics #howitworks #science",
+  "title": "How a camera flash works",
+  "comment": "#cameraflash #xenon #capacitor #physics"
+ },
+ "2026-12-06_cayley-hamilton.mp4": {
+  "ig": "Cayley-Hamilton theorem\n\nEvery square matrix satisfies its own characteristic equation. Checked with a 2x2 example: A² − 5A − 2I = 0, and it even gives you the inverse for free.\n\n#linearalgebra #cayleyhamilton #matrix #math #maths #eigenvalues #engineering #learnoninstagram",
+  "yt_desc": "Every square matrix satisfies its own characteristic equation. Checked with a 2x2 example: A² − 5A − 2I = 0, and it even gives you the inverse for free.\n\n#shorts #linearalgebra #cayleyhamilton #matrix #math #maths #eigenvalues #engineering",
+  "title": "Cayley-Hamilton theorem",
+  "comment": "#linearalgebra #cayleyhamilton #matrix #math"
  }
 }
