@@ -544,5 +544,23 @@
   "yt_desc": "Every square matrix satisfies its own characteristic equation. Checked with a 2x2 example: A² − 5A − 2I = 0, and it even gives you the inverse for free.\n\n#shorts #linearalgebra #cayleyhamilton #matrix #math #maths #eigenvalues #engineering",
   "title": "Cayley-Hamilton theorem",
   "comment": "#linearalgebra #cayleyhamilton #matrix #math"
+ },
+ "2026-12-07_lightbulb-filament.mp4": {
+  "ig": "How a lightbulb filament glows\n\nHow a lightbulb filament glows: a thin tungsten wire gets so hot from electric current that it shines. Why tungsten? Why no air in the bulb? And why do bulbs burn out?\n\n#lightbulb #filament #tungsten #electricity #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "How a lightbulb filament glows: a thin tungsten wire gets so hot from electric current that it shines. Why tungsten? Why no air in the bulb? And why do bulbs burn out?\n\n#shorts #lightbulb #filament #tungsten #electricity #physics #howitworks #science",
+  "title": "How a lightbulb filament glows",
+  "comment": "#lightbulb #filament #tungsten #electricity"
+ },
+ "2026-12-07_pendulum-clock.mp4": {
+  "ig": "How a pendulum clock keeps time\n\nHow a pendulum clock keeps time: why a swing takes the same time wide or small, why only the string length matters, and how the escapement gives it a tiny push every swing.\n\n#pendulum #pendulumclock #gravity #physics #howitworks #clock #science #learnoninstagram",
+  "yt_desc": "How a pendulum clock keeps time: why a swing takes the same time wide or small, why only the string length matters, and how the escapement gives it a tiny push every swing.\n\n#shorts #pendulum #pendulumclock #gravity #physics #howitworks #clock #science",
+  "title": "How a pendulum clock keeps time",
+  "comment": "#pendulum #pendulumclock #gravity #physics"
+ },
+ "2026-12-07_rotation-eigenvalues-complex.mp4": {
+  "ig": "Rotation matrices and complex eigenvalues\n\nWhy a rotation matrix has no real eigenvectors: its eigenvalues are complex, cos θ ± i sin θ, with length one. Real eigenvalues stretch, complex eigenvalues turn.\n\n#linearalgebra #eigenvalues #complexnumbers #rotation #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why a rotation matrix has no real eigenvectors: its eigenvalues are complex, cos θ ± i sin θ, with length one. Real eigenvalues stretch, complex eigenvalues turn.\n\n#shorts #linearalgebra #eigenvalues #complexnumbers #rotation #matrix #math #maths #engineering",
+  "title": "Rotation matrices and complex eigenvalues",
+  "comment": "#linearalgebra #eigenvalues #complexnumbers #rotation"
  }
 }
