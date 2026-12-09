@@ -562,5 +562,23 @@
   "yt_desc": "Why a rotation matrix has no real eigenvectors: its eigenvalues are complex, cos θ ± i sin θ, with length one. Real eigenvalues stretch, complex eigenvalues turn.\n\n#shorts #linearalgebra #eigenvalues #complexnumbers #rotation #matrix #math #maths #engineering",
   "title": "Rotation matrices and complex eigenvalues",
   "comment": "#linearalgebra #eigenvalues #complexnumbers #rotation"
+ },
+ "2026-12-08_barcode-scanner.mp4": {
+  "ig": "How a barcode scanner works\n\nHow a barcode scanner works: a red laser sweeps the stripes, a sensor turns black and white into a signal, and the timing gives a number that the store's computer turns into a price. Plus the check digit that catches bad scans.\n\n#barcode #barcodescanner #laser #technology #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "How a barcode scanner works: a red laser sweeps the stripes, a sensor turns black and white into a signal, and the timing gives a number that the store's computer turns into a price. Plus the check digit that catches bad scans.\n\n#shorts #barcode #barcodescanner #laser #technology #physics #howitworks #science",
+  "title": "How a barcode scanner works",
+  "comment": "#barcode #barcodescanner #laser #technology"
+ },
+ "2026-12-08_stethoscope.mp4": {
+  "ig": "How a stethoscope works\n\nHow a stethoscope works: why a heartbeat is loud in the tube but silent in open air, what the diaphragm and the bell do, and what the lub dub sound really is.\n\n#stethoscope #heartbeat #medicine #sound #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "How a stethoscope works: why a heartbeat is loud in the tube but silent in open air, what the diaphragm and the bell do, and what the lub dub sound really is.\n\n#shorts #stethoscope #heartbeat #medicine #sound #physics #howitworks #science",
+  "title": "How a stethoscope works",
+  "comment": "#stethoscope #heartbeat #medicine #sound"
+ },
+ "2026-12-08_reflection-eigenvalues.mp4": {
+  "ig": "Reflection matrix eigenvalues\n\nWhy a reflection matrix always has eigenvalues 1 and -1: vectors along the mirror stay, vectors across it flip, and the determinant is -1. Works for any mirror line.\n\n#linearalgebra #eigenvalues #reflection #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why a reflection matrix always has eigenvalues 1 and -1: vectors along the mirror stay, vectors across it flip, and the determinant is -1. Works for any mirror line.\n\n#shorts #linearalgebra #eigenvalues #reflection #matrix #math #maths #engineering",
+  "title": "Reflection matrix eigenvalues",
+  "comment": "#linearalgebra #eigenvalues #reflection #matrix"
  }
 }
