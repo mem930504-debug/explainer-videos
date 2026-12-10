@@ -580,5 +580,23 @@
   "yt_desc": "Why a reflection matrix always has eigenvalues 1 and -1: vectors along the mirror stay, vectors across it flip, and the determinant is -1. Works for any mirror line.\n\n#shorts #linearalgebra #eigenvalues #reflection #matrix #math #maths #engineering",
   "title": "Reflection matrix eigenvalues",
   "comment": "#linearalgebra #eigenvalues #reflection #matrix"
+ },
+ "2026-12-09_brain-freeze.mp4": {
+  "ig": "Why we get brain freeze\n\nWhy do we get brain freeze? Your brain isn't freezing: cold makes the blood vessels in the roof of your mouth tighten, then swell, and your brain misreads where the pain comes from.\n\n#brainfreeze #icecream #science #howitworks #biology #humanbody #nerves #learnoninstagram",
+  "yt_desc": "Why do we get brain freeze? Your brain isn't freezing: cold makes the blood vessels in the roof of your mouth tighten, then swell, and your brain misreads where the pain comes from.\n\n#shorts #brainfreeze #icecream #science #howitworks #biology #humanbody #nerves",
+  "title": "Why we get brain freeze",
+  "comment": "#brainfreeze #icecream #science #howitworks"
+ },
+ "2026-12-09_metal-detector.mp4": {
+  "ig": "How a metal detector works\n\nHow does a metal detector find a buried coin? A coil makes a changing magnetic field, the metal answers with eddy currents, and the electronics hear the answer.\n\n#metaldetector #metaldetecting #physics #electromagnetism #science #howitworks #eddycurrents #learnoninstagram",
+  "yt_desc": "How does a metal detector find a buried coin? A coil makes a changing magnetic field, the metal answers with eddy currents, and the electronics hear the answer.\n\n#shorts #metaldetector #metaldetecting #physics #electromagnetism #science #howitworks #eddycurrents",
+  "title": "How a metal detector works",
+  "comment": "#metaldetector #metaldetecting #physics #electromagnetism"
+ },
+ "2026-12-09_similar-matrices.mp4": {
+  "ig": "Similar matrices share eigenvalues\n\nWhy do similar matrices have the same eigenvalues? B = P⁻¹AP is just A seen from a new viewpoint, so the eigenvalues, trace and determinant don't change.\n\n#linearalgebra #eigenvalues #similarmatrices #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why do similar matrices have the same eigenvalues? B = P⁻¹AP is just A seen from a new viewpoint, so the eigenvalues, trace and determinant don't change.\n\n#shorts #linearalgebra #eigenvalues #similarmatrices #matrix #math #maths #engineering",
+  "title": "Similar matrices share eigenvalues",
+  "comment": "#linearalgebra #eigenvalues #similarmatrices #matrix"
  }
 }
