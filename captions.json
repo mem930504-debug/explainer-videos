@@ -598,5 +598,23 @@
   "yt_desc": "Why do similar matrices have the same eigenvalues? B = P⁻¹AP is just A seen from a new viewpoint, so the eigenvalues, trace and determinant don't change.\n\n#shorts #linearalgebra #eigenvalues #similarmatrices #matrix #math #maths #engineering",
   "title": "Similar matrices share eigenvalues",
   "comment": "#linearalgebra #eigenvalues #similarmatrices #matrix"
+ },
+ "2026-12-10_transpose-eigenvalues.mp4": {
+  "title": "Same eigenvalues as the transpose",
+  "ig": "Same eigenvalues as the transpose\n\nWhy does a matrix have the same eigenvalues as its transpose? Flipping rows and columns never changes the determinant, so det(A − λI) and det(Aᵀ − λI) are the same polynomial.\n\n#linearalgebra #eigenvalues #transpose #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why does a matrix have the same eigenvalues as its transpose? Flipping rows and columns never changes the determinant, so det(A − λI) and det(Aᵀ − λI) are the same polynomial.\n\n#shorts #linearalgebra #eigenvalues #transpose #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #eigenvalues #transpose #matrix"
+ },
+ "2026-12-10_pin-tumbler-lock.mp4": {
+  "title": "How a pin tumbler lock works",
+  "ig": "How a pin tumbler lock works\n\nHow does a key open a pin tumbler lock? The right key lifts every pin to exactly the shear line, so the plug is free to turn. A wrong key leaves one pin blocking it.\n\n#locks #pintumblerlock #keys #lockpicking #mechanics #howitworks #science #engineering #learnoninstagram",
+  "yt_desc": "How does a key open a pin tumbler lock? The right key lifts every pin to exactly the shear line, so the plug is free to turn. A wrong key leaves one pin blocking it.\n\n#shorts #locks #pintumblerlock #keys #lockpicking #mechanics #howitworks #science #engineering",
+  "comment": "#locks #pintumblerlock #keys #lockpicking"
+ },
+ "2026-12-10_sunburn.mp4": {
+  "title": "Why we get sunburned",
+  "ig": "Why we get sunburned\n\nWhy do we get sunburned? It's not heat: UV light damages the DNA in your skin cells, damaged cells self-destruct, and your immune system makes the skin red hours later.\n\n#sunburn #sunscreen #uv #skin #dna #biology #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do we get sunburned? It's not heat: UV light damages the DNA in your skin cells, damaged cells self-destruct, and your immune system makes the skin red hours later.\n\n#shorts #sunburn #sunscreen #uv #skin #dna #biology #howitworks #science",
+  "comment": "#sunburn #sunscreen #uv #skin"
  }
 }
