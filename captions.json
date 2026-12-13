@@ -634,5 +634,23 @@
   "ig": "Determinant equals product of eigenvalues\n\nWhy is the determinant the product of the eigenvalues? The determinant is how much a matrix scales area, and the eigenvalues are the stretch factors along its eigen-directions, so they multiply.\n\n#linearalgebra #determinant #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "Why is the determinant the product of the eigenvalues? The determinant is how much a matrix scales area, and the eigenvalues are the stretch factors along its eigen-directions, so they multiply.\n\n#shorts #linearalgebra #determinant #eigenvalues #matrix #math #maths #engineering",
   "comment": "#linearalgebra #determinant #eigenvalues #matrix"
+ },
+ "2026-12-12_washing-machine-spin.mp4": {
+  "title": "How a washing machine spins clothes dry",
+  "ig": "How a washing machine spins clothes dry\n\nHow a washing machine spins your clothes almost dry. The water isn't pushed out. It just keeps going straight while the drum turns away. Inertia in action!\n\n#washingmachine #centrifugal #inertia #physics #howitworks #science #newtonslaws #learnoninstagram",
+  "yt_desc": "How a washing machine spins your clothes almost dry. The water isn't pushed out. It just keeps going straight while the drum turns away. Inertia in action!\n\n#shorts #washingmachine #centrifugal #inertia #physics #howitworks #science #newtonslaws",
+  "comment": "#washingmachine #centrifugal #inertia #physics"
+ },
+ "2026-12-12_anti-lock-brakes.mp4": {
+  "title": "How anti-lock brakes work",
+  "ig": "How anti-lock brakes work\n\nHow anti-lock brakes (ABS) keep you steering in an emergency stop: sensors, a tiny computer and a valve pulsing the brake pressure many times a second.\n\n#abs #antilockbrakes #cars #brakes #physics #howitworks #engineering #learnoninstagram",
+  "yt_desc": "How anti-lock brakes (ABS) keep you steering in an emergency stop: sensors, a tiny computer and a valve pulsing the brake pressure many times a second.\n\n#shorts #abs #antilockbrakes #cars #brakes #physics #howitworks #engineering",
+  "comment": "#abs #antilockbrakes #cars #brakes"
+ },
+ "2026-12-12_nilpotent-eigenvalues.mp4": {
+  "title": "Nilpotent matrices have only zero eigenvalues",
+  "ig": "Nilpotent matrices have only zero eigenvalues\n\nWhy every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = λv, then λ^k v = 0, so λ = 0.\n\n#linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = λv, then λ^k v = 0, so λ = 0.\n\n#shorts #linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #nilpotent #eigenvalues #matrix"
  }
 }
