@@ -652,5 +652,23 @@
   "ig": "Nilpotent matrices have only zero eigenvalues\n\nWhy every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = λv, then λ^k v = 0, so λ = 0.\n\n#linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "Why every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = λv, then λ^k v = 0, so λ = 0.\n\n#shorts #linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering",
   "comment": "#linearalgebra #nilpotent #eigenvalues #matrix"
+ },
+ "2026-12-13_fingers-wrinkle.mp4": {
+  "title": "Why fingers wrinkle in water",
+  "ig": "Why fingers wrinkle in water\n\nWhy your fingers wrinkle in water. It's not just skin swelling. Your nerves narrow the blood vessels in your fingertips, and the folds work like rain tyre tread for wet grip.\n\n#fingers #wrinkledfingers #biology #humanbody #howitworks #science #nervoussystem #learnoninstagram",
+  "yt_desc": "Why your fingers wrinkle in water. It's not just skin swelling. Your nerves narrow the blood vessels in your fingertips, and the folds work like rain tyre tread for wet grip.\n\n#shorts #fingers #wrinkledfingers #biology #humanbody #howitworks #science #nervoussystem",
+  "comment": "#fingers #wrinkledfingers #biology #humanbody"
+ },
+ "2026-12-13_zipper.mp4": {
+  "title": "How a zipper locks together",
+  "ig": "How a zipper locks together\n\nHow a zipper locks together: staggered teeth, a Y shaped slider that squeezes them shut, and a wedge that pries them apart again.\n\n#zipper #howitworks #engineering #mechanics #physics #science #everydayscience #learnoninstagram",
+  "yt_desc": "How a zipper locks together: staggered teeth, a Y shaped slider that squeezes them shut, and a wedge that pries them apart again.\n\n#shorts #zipper #howitworks #engineering #mechanics #physics #science #everydayscience",
+  "comment": "#zipper #howitworks #engineering #mechanics"
+ },
+ "2026-12-13_zero-row-det.mp4": {
+  "title": "Zero row means zero determinant",
+  "ig": "Zero row means zero determinant\n\nWhy a matrix with a zero row always has determinant zero. The unit square gets flattened to a line, so the area scales by zero, and there is no inverse.\n\n#linearalgebra #determinant #matrix #math #maths #inverse #engineering #learnoninstagram",
+  "yt_desc": "Why a matrix with a zero row always has determinant zero. The unit square gets flattened to a line, so the area scales by zero, and there is no inverse.\n\n#shorts #linearalgebra #determinant #matrix #math #maths #inverse #engineering",
+  "comment": "#linearalgebra #determinant #matrix #math"
  }
 }
