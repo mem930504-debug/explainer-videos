@@ -670,5 +670,23 @@
   "ig": "Zero row means zero determinant\n\nWhy a matrix with a zero row always has determinant zero. The unit square gets flattened to a line, so the area scales by zero, and there is no inverse.\n\n#linearalgebra #determinant #matrix #math #maths #inverse #engineering #learnoninstagram",
   "yt_desc": "Why a matrix with a zero row always has determinant zero. The unit square gets flattened to a line, so the area scales by zero, and there is no inverse.\n\n#shorts #linearalgebra #determinant #matrix #math #maths #inverse #engineering",
   "comment": "#linearalgebra #determinant #matrix #math"
+ },
+ "2026-12-14_bike-gears.mp4": {
+  "title": "How bicycle gears work",
+  "ig": "How bicycle gears work\n\nHow a bicycle's gears trade force for distance. Count the teeth: a 40 tooth front gear and a 20 tooth rear gear spin the wheel twice per pedal turn, so a bigger rear gear means easier climbs.\n\n#bicyclegears #bikes #physics #mechanics #howitworks #science #engineering #learnoninstagram",
+  "yt_desc": "How a bicycle's gears trade force for distance. Count the teeth: a 40 tooth front gear and a 20 tooth rear gear spin the wheel twice per pedal turn, so a bigger rear gear means easier climbs.\n\n#shorts #bicyclegears #bikes #physics #mechanics #howitworks #science #engineering",
+  "comment": "#bicyclegears #bikes #physics #mechanics"
+ },
+ "2026-12-14_barometer.mp4": {
+  "title": "How a barometer weighs the air",
+  "ig": "How a barometer weighs the air\n\nHow a barometer weighs the air. In 1643 Torricelli turned a tube of mercury upside down, and the column that stayed up, about 760 mm, balances the weight of the atmosphere.\n\n#barometer #airpressure #physics #weather #howitworks #science #torricelli #learnoninstagram",
+  "yt_desc": "How a barometer weighs the air. In 1643 Torricelli turned a tube of mercury upside down, and the column that stayed up, about 760 mm, balances the weight of the atmosphere.\n\n#shorts #barometer #airpressure #physics #weather #howitworks #science #torricelli",
+  "comment": "#barometer #airpressure #physics #weather"
+ },
+ "2026-12-14_eigenvalue-powers.mp4": {
+  "title": "Eigenvalues of matrix powers",
+  "ig": "Eigenvalues of matrix powers\n\nThe eigenvalues of A^k are just the eigenvalues of A to the power k. Diagonal matrices show it: 2 and 3 become 2^n and 3^n, with the same eigenvectors.\n\n#linearalgebra #eigenvalues #matrix #math #maths #matrixpowers #engineering #learnoninstagram",
+  "yt_desc": "The eigenvalues of A^k are just the eigenvalues of A to the power k. Diagonal matrices show it: 2 and 3 become 2^n and 3^n, with the same eigenvectors.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #matrixpowers #engineering",
+  "comment": "#linearalgebra #eigenvalues #matrix #math"
  }
 }
