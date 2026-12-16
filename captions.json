@@ -688,5 +688,23 @@
   "ig": "Eigenvalues of matrix powers\n\nThe eigenvalues of A^k are just the eigenvalues of A to the power k. Diagonal matrices show it: 2 and 3 become 2^n and 3^n, with the same eigenvectors.\n\n#linearalgebra #eigenvalues #matrix #math #maths #matrixpowers #engineering #learnoninstagram",
   "yt_desc": "The eigenvalues of A^k are just the eigenvalues of A to the power k. Diagonal matrices show it: 2 and 3 become 2^n and 3^n, with the same eigenvectors.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #matrixpowers #engineering",
   "comment": "#linearalgebra #eigenvalues #matrix #math"
+ },
+ "2026-12-15_moon-illusion.mp4": {
+  "title": "Why the moon looks bigger near the horizon",
+  "ig": "Why the moon looks bigger near the horizon\n\nWhy the moon looks bigger near the horizon. A coin at arm's length covers it both times: the moon's size on your eye doesn't change, so the moon illusion happens in your brain.\n\n#moonillusion #moon #astronomy #psychology #optics #howitworks #science #learnoninstagram",
+  "yt_desc": "Why the moon looks bigger near the horizon. A coin at arm's length covers it both times: the moon's size on your eye doesn't change, so the moon illusion happens in your brain.\n\n#shorts #moonillusion #moon #astronomy #psychology #optics #howitworks #science",
+  "comment": "#moonillusion #moon #astronomy #psychology"
+ },
+ "2026-12-15_refrigerator.mp4": {
+  "title": "How a refrigerator keeps food cold",
+  "ig": "How a refrigerator keeps food cold\n\nHow a refrigerator keeps food cold. It doesn't make cold, it pumps heat out: refrigerant boils inside, gets squeezed hot by the compressor, then releases heat through the coils at the back.\n\n#refrigerator #heatpump #thermodynamics #physics #howitworks #science #engineering #learnoninstagram",
+  "yt_desc": "How a refrigerator keeps food cold. It doesn't make cold, it pumps heat out: refrigerant boils inside, gets squeezed hot by the compressor, then releases heat through the coils at the back.\n\n#shorts #refrigerator #heatpump #thermodynamics #physics #howitworks #science #engineering",
+  "comment": "#refrigerator #heatpump #thermodynamics #physics"
+ },
+ "2026-12-15_symmetric-2x2-eigenvalues.mp4": {
+  "title": "Eigenvalues of a symmetric 2x2 matrix",
+  "ig": "Eigenvalues of a symmetric 2x2 matrix\n\nHow to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - λI) = 0: for [2 1; 1 2] you get λ = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "How to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - λI) = 0: for [2 1; 1 2] you get λ = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#shorts #linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #eigenvalues #symmetricmatrix #matrix"
  }
 }
