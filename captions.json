@@ -706,5 +706,23 @@
   "ig": "Eigenvalues of a symmetric 2x2 matrix\n\nHow to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - λI) = 0: for [2 1; 1 2] you get λ = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "How to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - λI) = 0: for [2 1; 1 2] you get λ = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#shorts #linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering",
   "comment": "#linearalgebra #eigenvalues #symmetricmatrix #matrix"
+ },
+ "2026-12-16_why-the-wind-blows.mp4": {
+  "title": "Why the wind blows",
+  "ig": "Why the wind blows\n\nWhy the wind blows. The Sun heats land faster than sea, warm air rises, cooler air rushes in to fill the low pressure: wind is air flowing from high to low pressure.\n\n#wind #weather #atmosphere #airpressure #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "Why the wind blows. The Sun heats land faster than sea, warm air rises, cooler air rushes in to fill the low pressure: wind is air flowing from high to low pressure.\n\n#shorts #wind #weather #atmosphere #airpressure #physics #howitworks #science",
+  "comment": "#wind #weather #atmosphere #airpressure"
+ },
+ "2026-12-16_flashlight.mp4": {
+  "title": "How a flashlight works",
+  "ig": "How a flashlight works\n\nHow a flashlight works. The button just closes a circuit: charge flows from the battery through the bulb or LED, and a curved reflector bounces the light into one beam.\n\n#flashlight #electricity #circuits #led #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "How a flashlight works. The button just closes a circuit: charge flows from the battery through the bulb or LED, and a curved reflector bounces the light into one beam.\n\n#shorts #flashlight #electricity #circuits #led #physics #howitworks #science",
+  "comment": "#flashlight #electricity #circuits #led"
+ },
+ "2026-12-16_rank-of-a-product.mp4": {
+  "title": "Rank of a matrix product",
+  "ig": "Rank of a matrix product\n\nWhy rank(AB) is at most min(rank A, rank B). B flattens space first, and A can never bring back a dimension that is already lost, so a product is only as strong as its weakest link.\n\n#linearalgebra #matrixrank #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why rank(AB) is at most min(rank A, rank B). B flattens space first, and A can never bring back a dimension that is already lost, so a product is only as strong as its weakest link.\n\n#shorts #linearalgebra #matrixrank #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #matrixrank #matrix #math"
  }
 }
