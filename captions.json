@@ -192,8 +192,8 @@
   "comment": "#nuclearpower #nuclearenergy #energy #physics"
  },
  "2026-11-17_seasons.mp4": {
-  "ig": "Why we have seasons\n\nEarth is closest to the Sun in early January, so it's not distance. A 23.5° tilt that always points the same way makes each half take turns leaning in: higher sun, more energy per square metre, and 18-hour days in Stockholm.\n\n#seasons #earth #astronomy #space #sun #earthscience #geography #science #nature #learnoninstagram #education #stem #explained",
-  "yt_desc": "Earth is closest to the Sun in early January, so it's not distance. A 23.5° tilt that always points the same way makes each half take turns leaning in: higher sun, more energy per square metre, and 18-hour days in Stockholm.\n\n#seasons #earth #astronomy #space #sun #earthscience #geography #science #nature #shorts #education #stem",
+  "ig": "Why we have seasons\n\nEarth is closest to the Sun in early January, so it's not distance. A 23.5\u00b0 tilt that always points the same way makes each half take turns leaning in: higher sun, more energy per square metre, and 18-hour days in Stockholm.\n\n#seasons #earth #astronomy #space #sun #earthscience #geography #science #nature #learnoninstagram #education #stem #explained",
+  "yt_desc": "Earth is closest to the Sun in early January, so it's not distance. A 23.5\u00b0 tilt that always points the same way makes each half take turns leaning in: higher sun, more energy per square metre, and 18-hour days in Stockholm.\n\n#seasons #earth #astronomy #space #sun #earthscience #geography #science #nature #shorts #education #stem",
   "title": "Why we have seasons",
   "comment": "#seasons #earth #astronomy #space"
  },
@@ -216,14 +216,14 @@
   "comment": "#moon #moonphases #space #astronomy"
  },
  "2026-11-18_planes-3d.mp4": {
-  "ig": "Planes in 3D: parametric form vs normal form\n\nOne plane, two descriptions. Parametric form (1,0,0) + s(1,1,0) + t(0,1,1) makes points; normal form x − y + z = 1 checks them. The normal comes from u × v = (1, −1, 1).\n\n#linearalgebra #planes #vectors #crossproduct #math #maths #engineering #learnoninstagram",
-  "yt_desc": "One plane, two descriptions. Parametric form (1,0,0) + s(1,1,0) + t(0,1,1) makes points; normal form x − y + z = 1 checks them. The normal comes from u × v = (1, −1, 1).\n\n#shorts #linearalgebra #planes #vectors #crossproduct #math #maths #engineering",
+  "ig": "Planes in 3D: parametric form vs normal form\n\nOne plane, two descriptions. Parametric form (1,0,0) + s(1,1,0) + t(0,1,1) makes points; normal form x \u2212 y + z = 1 checks them. The normal comes from u \u00d7 v = (1, \u22121, 1).\n\n#linearalgebra #planes #vectors #crossproduct #math #maths #engineering #learnoninstagram",
+  "yt_desc": "One plane, two descriptions. Parametric form (1,0,0) + s(1,1,0) + t(0,1,1) makes points; normal form x \u2212 y + z = 1 checks them. The normal comes from u \u00d7 v = (1, \u22121, 1).\n\n#shorts #linearalgebra #planes #vectors #crossproduct #math #maths #engineering",
   "title": "Planes in 3D: parametric form vs normal form",
   "comment": "#linearalgebra #planes #vectors #crossproduct"
  },
  "2026-11-19_pressure-cooker.mp4": {
-  "ig": "How a pressure cooker cooks faster\n\nA pressure cooker doesn't add more heat. Its sealed lid traps steam, pressure rises to about twice normal air pressure, and water then boils at about 120 °C instead of 100 °C. Hotter water cooks food in roughly a third of the time.\n\n#pressurecooker #cooking #physics #boilingpoint #howitworks #science #kitchenscience #learnoninstagram",
-  "yt_desc": "A pressure cooker doesn't add more heat. Its sealed lid traps steam, pressure rises to about twice normal air pressure, and water then boils at about 120 °C instead of 100 °C. Hotter water cooks food in roughly a third of the time.\n\n#shorts #pressurecooker #cooking #physics #boilingpoint #howitworks #science #kitchenscience",
+  "ig": "How a pressure cooker cooks faster\n\nA pressure cooker doesn't add more heat. Its sealed lid traps steam, pressure rises to about twice normal air pressure, and water then boils at about 120 \u00b0C instead of 100 \u00b0C. Hotter water cooks food in roughly a third of the time.\n\n#pressurecooker #cooking #physics #boilingpoint #howitworks #science #kitchenscience #learnoninstagram",
+  "yt_desc": "A pressure cooker doesn't add more heat. Its sealed lid traps steam, pressure rises to about twice normal air pressure, and water then boils at about 120 \u00b0C instead of 100 \u00b0C. Hotter water cooks food in roughly a third of the time.\n\n#shorts #pressurecooker #cooking #physics #boilingpoint #howitworks #science #kitchenscience",
   "title": "How a pressure cooker cooks faster",
   "comment": "#pressurecooker #cooking #physics #boilingpoint"
  },
@@ -234,8 +234,8 @@
   "comment": "#soapbubbles #surfacetension #physics #howitworks"
  },
  "2026-11-19_projection-matrix.mp4": {
-  "ig": "Projection matrices: why P squared equals P\n\nProject b = (3, 1) onto the line through (1, 1): P = a aᵀ / aᵀa = ½ [1 1; 1 1], so Pb = (2, 2) and the error (1, −1) is perpendicular to the line. Projecting again changes nothing, so P² = P, and the eigenvalues can only be 0 or 1.\n\n#linearalgebra #projection #matrix #eigenvalues #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Project b = (3, 1) onto the line through (1, 1): P = a aᵀ / aᵀa = ½ [1 1; 1 1], so Pb = (2, 2) and the error (1, −1) is perpendicular to the line. Projecting again changes nothing, so P² = P, and the eigenvalues can only be 0 or 1.\n\n#shorts #linearalgebra #projection #matrix #eigenvalues #math #maths #engineering",
+  "ig": "Projection matrices: why P squared equals P\n\nProject b = (3, 1) onto the line through (1, 1): P = a a\u1d40 / a\u1d40a = \u00bd [1 1; 1 1], so Pb = (2, 2) and the error (1, \u22121) is perpendicular to the line. Projecting again changes nothing, so P\u00b2 = P, and the eigenvalues can only be 0 or 1.\n\n#linearalgebra #projection #matrix #eigenvalues #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Project b = (3, 1) onto the line through (1, 1): P = a a\u1d40 / a\u1d40a = \u00bd [1 1; 1 1], so Pb = (2, 2) and the error (1, \u22121) is perpendicular to the line. Projecting again changes nothing, so P\u00b2 = P, and the eigenvalues can only be 0 or 1.\n\n#shorts #linearalgebra #projection #matrix #eigenvalues #math #maths #engineering",
   "title": "Projection matrices: why P squared equals P",
   "comment": "#linearalgebra #projection #matrix #eigenvalues"
  },
@@ -294,8 +294,8 @@
   "comment": "#linearalgebra #trace #eigenvalues #matrix"
  },
  "2026-11-23_lightning.mp4": {
-  "ig": "How lightning forms\n\nHow does a lightning bolt actually form? Ice, hail, a giant cloud battery and a 30,000 °C spark.\n\n#lightning #thunderstorm #weather #physics #electricity #howitworks #science #learnoninstagram",
-  "yt_desc": "How does a lightning bolt actually form? Ice, hail, a giant cloud battery and a 30,000 °C spark.\n\n#shorts #lightning #thunderstorm #weather #physics #electricity #howitworks #science",
+  "ig": "How lightning forms\n\nHow does a lightning bolt actually form? Ice, hail, a giant cloud battery and a 30,000 \u00b0C spark.\n\n#lightning #thunderstorm #weather #physics #electricity #howitworks #science #learnoninstagram",
+  "yt_desc": "How does a lightning bolt actually form? Ice, hail, a giant cloud battery and a 30,000 \u00b0C spark.\n\n#shorts #lightning #thunderstorm #weather #physics #electricity #howitworks #science",
   "title": "How lightning forms",
   "comment": "#lightning #thunderstorm #weather #physics"
  },
@@ -342,8 +342,8 @@
   "comment": "#sunset #rayleighscattering #sky #physics"
  },
  "2026-11-25_ata-psd.mp4": {
-  "ig": "Why A transpose A is never negative\n\nWhy is A transpose A never negative? Because x transpose A transpose A x = |Ax|² ≥ 0.\n\n#linearalgebra #positivesemidefinite #transpose #symmetricmatrix #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Why is A transpose A never negative? Because x transpose A transpose A x = |Ax|² ≥ 0.\n\n#shorts #linearalgebra #positivesemidefinite #transpose #symmetricmatrix #matrix #math #maths #engineering",
+  "ig": "Why A transpose A is never negative\n\nWhy is A transpose A never negative? Because x transpose A transpose A x = |Ax|\u00b2 \u2265 0.\n\n#linearalgebra #positivesemidefinite #transpose #symmetricmatrix #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why is A transpose A never negative? Because x transpose A transpose A x = |Ax|\u00b2 \u2265 0.\n\n#shorts #linearalgebra #positivesemidefinite #transpose #symmetricmatrix #matrix #math #maths #engineering",
   "title": "Why A transpose A is never negative",
   "comment": "#linearalgebra #positivesemidefinite #transpose #symmetricmatrix"
  },
@@ -450,8 +450,8 @@
   "comment": "#camera #camerasensor #bayerfilter #photography"
  },
  "2026-12-01_eigenvalues-a-squared-inverse.mp4": {
-  "ig": "Eigenvalues of A squared and A inverse\n\nIf A has eigenvalue λ, then A² has λ² and A⁻¹ has 1/λ, with the same eigenvectors. See the proof and a 2x2 example.\n\n#linearalgebra #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "If A has eigenvalue λ, then A² has λ² and A⁻¹ has 1/λ, with the same eigenvectors. See the proof and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #engineering",
+  "ig": "Eigenvalues of A squared and A inverse\n\nIf A has eigenvalue \u03bb, then A\u00b2 has \u03bb\u00b2 and A\u207b\u00b9 has 1/\u03bb, with the same eigenvectors. See the proof and a 2x2 example.\n\n#linearalgebra #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "If A has eigenvalue \u03bb, then A\u00b2 has \u03bb\u00b2 and A\u207b\u00b9 has 1/\u03bb, with the same eigenvectors. See the proof and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #matrix #math #maths #engineering",
   "title": "Eigenvalues of A squared and A inverse",
   "comment": "#linearalgebra #eigenvalues #matrix #math"
  },
@@ -486,8 +486,8 @@
   "comment": "#staticelectricity #electricity #physics #spark"
  },
  "2026-12-03_projection-eigenvalues.mp4": {
-  "ig": "Projection matrix eigenvalues\n\nWhy can a projection matrix only have eigenvalues 0 and 1? Because P² = P gives λ² = λ. See the geometry and a 2x2 example.\n\n#linearalgebra #eigenvalues #projection #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Why can a projection matrix only have eigenvalues 0 and 1? Because P² = P gives λ² = λ. See the geometry and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #projection #matrix #math #maths #engineering",
+  "ig": "Projection matrix eigenvalues\n\nWhy can a projection matrix only have eigenvalues 0 and 1? Because P\u00b2 = P gives \u03bb\u00b2 = \u03bb. See the geometry and a 2x2 example.\n\n#linearalgebra #eigenvalues #projection #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why can a projection matrix only have eigenvalues 0 and 1? Because P\u00b2 = P gives \u03bb\u00b2 = \u03bb. See the geometry and a 2x2 example.\n\n#shorts #linearalgebra #eigenvalues #projection #matrix #math #maths #engineering",
   "title": "Projection matrix eigenvalues",
   "comment": "#linearalgebra #eigenvalues #projection #matrix"
  },
@@ -504,8 +504,8 @@
   "comment": "#blinking #eyes #biology #health"
  },
  "2026-12-04_eigen-trace-det.mp4": {
-  "ig": "Eigenvalues from trace and determinant\n\nFind the eigenvalues of a 2x2 matrix without a long calculation: λ² − trace·λ + det = 0. Worked example with A = [[4,1],[2,3]].\n\n#linearalgebra #eigenvalues #trace #determinant #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Find the eigenvalues of a 2x2 matrix without a long calculation: λ² − trace·λ + det = 0. Worked example with A = [[4,1],[2,3]].\n\n#shorts #linearalgebra #eigenvalues #trace #determinant #matrix #math #maths #engineering",
+  "ig": "Eigenvalues from trace and determinant\n\nFind the eigenvalues of a 2x2 matrix without a long calculation: \u03bb\u00b2 \u2212 trace\u00b7\u03bb + det = 0. Worked example with A = [[4,1],[2,3]].\n\n#linearalgebra #eigenvalues #trace #determinant #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Find the eigenvalues of a 2x2 matrix without a long calculation: \u03bb\u00b2 \u2212 trace\u00b7\u03bb + det = 0. Worked example with A = [[4,1],[2,3]].\n\n#shorts #linearalgebra #eigenvalues #trace #determinant #matrix #math #maths #engineering",
   "title": "Eigenvalues from trace and determinant",
   "comment": "#linearalgebra #eigenvalues #trace #determinant"
  },
@@ -522,8 +522,8 @@
   "comment": "#sneeze #biology #anatomy #health"
  },
  "2026-12-05_det-product.mp4": {
-  "ig": "Why det(AB) = det A times det B\n\nWhy does det(AB) = det A · det B? Determinants are area stretch factors, and doing two maps in a row multiplies the stretches. Worked example included.\n\n#linearalgebra #determinant #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Why does det(AB) = det A · det B? Determinants are area stretch factors, and doing two maps in a row multiplies the stretches. Worked example included.\n\n#shorts #linearalgebra #determinant #matrix #math #maths #engineering",
+  "ig": "Why det(AB) = det A times det B\n\nWhy does det(AB) = det A \u00b7 det B? Determinants are area stretch factors, and doing two maps in a row multiplies the stretches. Worked example included.\n\n#linearalgebra #determinant #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why does det(AB) = det A \u00b7 det B? Determinants are area stretch factors, and doing two maps in a row multiplies the stretches. Worked example included.\n\n#shorts #linearalgebra #determinant #matrix #math #maths #engineering",
   "title": "Why det(AB) = det A times det B",
   "comment": "#linearalgebra #determinant #matrix #math"
  },
@@ -540,8 +540,8 @@
   "comment": "#cameraflash #xenon #capacitor #physics"
  },
  "2026-12-06_cayley-hamilton.mp4": {
-  "ig": "Cayley-Hamilton theorem\n\nEvery square matrix satisfies its own characteristic equation. Checked with a 2x2 example: A² − 5A − 2I = 0, and it even gives you the inverse for free.\n\n#linearalgebra #cayleyhamilton #matrix #math #maths #eigenvalues #engineering #learnoninstagram",
-  "yt_desc": "Every square matrix satisfies its own characteristic equation. Checked with a 2x2 example: A² − 5A − 2I = 0, and it even gives you the inverse for free.\n\n#shorts #linearalgebra #cayleyhamilton #matrix #math #maths #eigenvalues #engineering",
+  "ig": "Cayley-Hamilton theorem\n\nEvery square matrix satisfies its own characteristic equation. Checked with a 2x2 example: A\u00b2 \u2212 5A \u2212 2I = 0, and it even gives you the inverse for free.\n\n#linearalgebra #cayleyhamilton #matrix #math #maths #eigenvalues #engineering #learnoninstagram",
+  "yt_desc": "Every square matrix satisfies its own characteristic equation. Checked with a 2x2 example: A\u00b2 \u2212 5A \u2212 2I = 0, and it even gives you the inverse for free.\n\n#shorts #linearalgebra #cayleyhamilton #matrix #math #maths #eigenvalues #engineering",
   "title": "Cayley-Hamilton theorem",
   "comment": "#linearalgebra #cayleyhamilton #matrix #math"
  },
@@ -558,8 +558,8 @@
   "comment": "#pendulum #pendulumclock #gravity #physics"
  },
  "2026-12-07_rotation-eigenvalues-complex.mp4": {
-  "ig": "Rotation matrices and complex eigenvalues\n\nWhy a rotation matrix has no real eigenvectors: its eigenvalues are complex, cos θ ± i sin θ, with length one. Real eigenvalues stretch, complex eigenvalues turn.\n\n#linearalgebra #eigenvalues #complexnumbers #rotation #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Why a rotation matrix has no real eigenvectors: its eigenvalues are complex, cos θ ± i sin θ, with length one. Real eigenvalues stretch, complex eigenvalues turn.\n\n#shorts #linearalgebra #eigenvalues #complexnumbers #rotation #matrix #math #maths #engineering",
+  "ig": "Rotation matrices and complex eigenvalues\n\nWhy a rotation matrix has no real eigenvectors: its eigenvalues are complex, cos \u03b8 \u00b1 i sin \u03b8, with length one. Real eigenvalues stretch, complex eigenvalues turn.\n\n#linearalgebra #eigenvalues #complexnumbers #rotation #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why a rotation matrix has no real eigenvectors: its eigenvalues are complex, cos \u03b8 \u00b1 i sin \u03b8, with length one. Real eigenvalues stretch, complex eigenvalues turn.\n\n#shorts #linearalgebra #eigenvalues #complexnumbers #rotation #matrix #math #maths #engineering",
   "title": "Rotation matrices and complex eigenvalues",
   "comment": "#linearalgebra #eigenvalues #complexnumbers #rotation"
  },
@@ -594,15 +594,15 @@
   "comment": "#metaldetector #metaldetecting #physics #electromagnetism"
  },
  "2026-12-09_similar-matrices.mp4": {
-  "ig": "Similar matrices share eigenvalues\n\nWhy do similar matrices have the same eigenvalues? B = P⁻¹AP is just A seen from a new viewpoint, so the eigenvalues, trace and determinant don't change.\n\n#linearalgebra #eigenvalues #similarmatrices #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Why do similar matrices have the same eigenvalues? B = P⁻¹AP is just A seen from a new viewpoint, so the eigenvalues, trace and determinant don't change.\n\n#shorts #linearalgebra #eigenvalues #similarmatrices #matrix #math #maths #engineering",
+  "ig": "Similar matrices share eigenvalues\n\nWhy do similar matrices have the same eigenvalues? B = P\u207b\u00b9AP is just A seen from a new viewpoint, so the eigenvalues, trace and determinant don't change.\n\n#linearalgebra #eigenvalues #similarmatrices #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why do similar matrices have the same eigenvalues? B = P\u207b\u00b9AP is just A seen from a new viewpoint, so the eigenvalues, trace and determinant don't change.\n\n#shorts #linearalgebra #eigenvalues #similarmatrices #matrix #math #maths #engineering",
   "title": "Similar matrices share eigenvalues",
   "comment": "#linearalgebra #eigenvalues #similarmatrices #matrix"
  },
  "2026-12-10_transpose-eigenvalues.mp4": {
   "title": "Same eigenvalues as the transpose",
-  "ig": "Same eigenvalues as the transpose\n\nWhy does a matrix have the same eigenvalues as its transpose? Flipping rows and columns never changes the determinant, so det(A − λI) and det(Aᵀ − λI) are the same polynomial.\n\n#linearalgebra #eigenvalues #transpose #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Why does a matrix have the same eigenvalues as its transpose? Flipping rows and columns never changes the determinant, so det(A − λI) and det(Aᵀ − λI) are the same polynomial.\n\n#shorts #linearalgebra #eigenvalues #transpose #matrix #math #maths #engineering",
+  "ig": "Same eigenvalues as the transpose\n\nWhy does a matrix have the same eigenvalues as its transpose? Flipping rows and columns never changes the determinant, so det(A \u2212 \u03bbI) and det(A\u1d40 \u2212 \u03bbI) are the same polynomial.\n\n#linearalgebra #eigenvalues #transpose #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why does a matrix have the same eigenvalues as its transpose? Flipping rows and columns never changes the determinant, so det(A \u2212 \u03bbI) and det(A\u1d40 \u2212 \u03bbI) are the same polynomial.\n\n#shorts #linearalgebra #eigenvalues #transpose #matrix #math #maths #engineering",
   "comment": "#linearalgebra #eigenvalues #transpose #matrix"
  },
  "2026-12-10_pin-tumbler-lock.mp4": {
@@ -649,8 +649,8 @@
  },
  "2026-12-12_nilpotent-eigenvalues.mp4": {
   "title": "Nilpotent matrices have only zero eigenvalues",
-  "ig": "Nilpotent matrices have only zero eigenvalues\n\nWhy every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = λv, then λ^k v = 0, so λ = 0.\n\n#linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "Why every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = λv, then λ^k v = 0, so λ = 0.\n\n#shorts #linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering",
+  "ig": "Nilpotent matrices have only zero eigenvalues\n\nWhy every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = \u03bbv, then \u03bb^k v = 0, so \u03bb = 0.\n\n#linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why every eigenvalue of a nilpotent matrix is zero. A short proof: if N^k = 0 and Nv = \u03bbv, then \u03bb^k v = 0, so \u03bb = 0.\n\n#shorts #linearalgebra #nilpotent #eigenvalues #matrix #math #maths #engineering",
   "comment": "#linearalgebra #nilpotent #eigenvalues #matrix"
  },
  "2026-12-13_fingers-wrinkle.mp4": {
@@ -703,8 +703,8 @@
  },
  "2026-12-15_symmetric-2x2-eigenvalues.mp4": {
   "title": "Eigenvalues of a symmetric 2x2 matrix",
-  "ig": "Eigenvalues of a symmetric 2x2 matrix\n\nHow to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - λI) = 0: for [2 1; 1 2] you get λ = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering #learnoninstagram",
-  "yt_desc": "How to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - λI) = 0: for [2 1; 1 2] you get λ = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#shorts #linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering",
+  "ig": "Eigenvalues of a symmetric 2x2 matrix\n\nHow to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - \u03bbI) = 0: for [2 1; 1 2] you get \u03bb = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "How to find the eigenvalues of a symmetric 2x2 matrix by hand. Solve det(A - \u03bbI) = 0: for [2 1; 1 2] you get \u03bb = 1 and 3, and the eigenvectors (1, 1) and (1, -1) are perpendicular.\n\n#shorts #linearalgebra #eigenvalues #symmetricmatrix #matrix #math #maths #engineering",
   "comment": "#linearalgebra #eigenvalues #symmetricmatrix #matrix"
  },
  "2026-12-16_why-the-wind-blows.mp4": {
@@ -724,5 +724,23 @@
   "ig": "Rank of a matrix product\n\nWhy rank(AB) is at most min(rank A, rank B). B flattens space first, and A can never bring back a dimension that is already lost, so a product is only as strong as its weakest link.\n\n#linearalgebra #matrixrank #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "Why rank(AB) is at most min(rank A, rank B). B flattens space first, and A can never bring back a dimension that is already lost, so a product is only as strong as its weakest link.\n\n#shorts #linearalgebra #matrixrank #matrix #math #maths #engineering",
   "comment": "#linearalgebra #matrixrank #matrix #math"
+ },
+ "2026-12-17_elevator-safety.mp4": {
+  "title": "How an elevator stays safe",
+  "ig": "How an elevator stays safe\n\nseveral ropes, a speed governor that grabs a rope, steel wedges that bite the rails and a spring brake that closes when power fails: it is built so that failure makes it safer.\n\n#elevator #engineering #safety #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "several ropes, a speed governor that grabs a rope, steel wedges that bite the rails and a spring brake that closes when power fails: it is built so that failure makes it safer.\n\n#shorts #elevator #engineering #safety #physics #howitworks #science",
+  "comment": "#elevator #engineering #safety #physics"
+ },
+ "2026-12-17_fingerprints.mp4": {
+  "title": "Why we have fingerprints",
+  "ig": "Why we have fingerprints\n\nnobody has fully settled it: the ridges probably help with grip, amplify vibrations so you can feel fine texture, and channel away sweat, and they form before birth and last for life.\n\n#fingerprints #biology #anatomy #touch #howitworks #science #learnoninstagram",
+  "yt_desc": "nobody has fully settled it: the ridges probably help with grip, amplify vibrations so you can feel fine texture, and channel away sweat, and they form before birth and last for life.\n\n#shorts #fingerprints #biology #anatomy #touch #howitworks #science",
+  "comment": "#fingerprints #biology #anatomy #touch"
+ },
+ "2026-12-17_four-subspaces.mp4": {
+  "title": "The four fundamental subspaces",
+  "ig": "The four fundamental subspaces\n\nfor a matrix, the row space is perpendicular to the null space and the column space is perpendicular to the left null space, and the dimensions r, n-r, r and m-r fill their spaces exactly.\n\n#linearalgebra #subspaces #nullspace #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "for a matrix, the row space is perpendicular to the null space and the column space is perpendicular to the left null space, and the dimensions r, n-r, r and m-r fill their spaces exactly.\n\n#shorts #linearalgebra #subspaces #nullspace #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #subspaces #nullspace #matrix"
  }
 }
