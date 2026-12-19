@@ -742,5 +742,23 @@
   "ig": "The four fundamental subspaces\n\nfor a matrix, the row space is perpendicular to the null space and the column space is perpendicular to the left null space, and the dimensions r, n-r, r and m-r fill their spaces exactly.\n\n#linearalgebra #subspaces #nullspace #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "for a matrix, the row space is perpendicular to the null space and the column space is perpendicular to the left null space, and the dimensions r, n-r, r and m-r fill their spaces exactly.\n\n#shorts #linearalgebra #subspaces #nullspace #matrix #math #maths #engineering",
   "comment": "#linearalgebra #subspaces #nullspace #matrix"
+ },
+ "2026-12-18_fridge-seal.mp4": {
+  "title": "Why a fridge door stays shut",
+  "ig": "Why a fridge door stays shut\n\na magnetic strip in a soft rubber gasket pulls the door tight, the rubber fills tiny gaps, and cooling air adds a little extra grip. try the paper test to check your seal.\n\n#refrigerator #magnets #physics #homehacks #howitworks #science #learnoninstagram",
+  "yt_desc": "a magnetic strip in a soft rubber gasket pulls the door tight, the rubber fills tiny gaps, and cooling air adds a little extra grip. try the paper test to check your seal.\n\n#shorts #refrigerator #magnets #physics #homehacks #howitworks #science",
+  "comment": "#refrigerator #magnets #physics #homehacks"
+ },
+ "2026-12-18_drone-level.mp4": {
+  "title": "How a drone stays level",
+  "ig": "How a drone stays level\n\na gyroscope and accelerometer feel every tilt, and a PID controller speeds up or slows down each motor hundreds of times a second to bring it back to flat.\n\n#drone #engineering #sensors #control #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "a gyroscope and accelerometer feel every tilt, and a PID controller speeds up or slows down each motor hundreds of times a second to bring it back to flat.\n\n#shorts #drone #engineering #sensors #control #physics #howitworks #science",
+  "comment": "#drone #engineering #sensors #control"
+ },
+ "2026-12-18_kernel-image.mp4": {
+  "title": "Kernel and image of a matrix",
+  "ig": "Kernel and image of a matrix\n\nthe kernel is everything a matrix squashes to zero, the image is everything it can reach, and their dimensions add up to the number of inputs (rank nullity).\n\n#linearalgebra #kernel #image #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "the kernel is everything a matrix squashes to zero, the image is everything it can reach, and their dimensions add up to the number of inputs (rank nullity).\n\n#shorts #linearalgebra #kernel #image #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #kernel #image #matrix"
  }
 }
