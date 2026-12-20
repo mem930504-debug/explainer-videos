@@ -760,5 +760,23 @@
   "ig": "Kernel and image of a matrix\n\nthe kernel is everything a matrix squashes to zero, the image is everything it can reach, and their dimensions add up to the number of inputs (rank nullity).\n\n#linearalgebra #kernel #image #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "the kernel is everything a matrix squashes to zero, the image is everything it can reach, and their dimensions add up to the number of inputs (rank nullity).\n\n#shorts #linearalgebra #kernel #image #matrix #math #maths #engineering",
   "comment": "#linearalgebra #kernel #image #matrix"
+ },
+ "2026-12-19_smartwatch.mp4": {
+  "title": "How does a smartwatch measure your heart rate with just green light?",
+  "ig": "How does a smartwatch measure your heart rate with just green light?\n\nBlood absorbs green light, and every heartbeat makes the flicker change.\n\n#smartwatch #heartrate #applewatch #wearabletech #howitworks #science #physics #health #learnoninstagram",
+  "yt_desc": "Blood absorbs green light, and every heartbeat makes the flicker change.\n\n#shorts #smartwatch #heartrate #applewatch #wearabletech #howitworks #science #physics #health",
+  "comment": "#smartwatch #heartrate #applewatch #wearabletech"
+ },
+ "2026-12-19_coin-vending.mp4": {
+  "title": "How does a vending machine tell a real coin from a fake in under a second?",
+  "ig": "How does a vending machine tell a real coin from a fake in under a second?\n\nEddy currents give every coin a magnetic fingerprint.\n\n#vendingmachine #eddycurrents #electromagnetism #physics #howitworks #science #engineering #learnoninstagram",
+  "yt_desc": "Eddy currents give every coin a magnetic fingerprint.\n\n#shorts #vendingmachine #eddycurrents #electromagnetism #physics #howitworks #science #engineering",
+  "comment": "#vendingmachine #eddycurrents #electromagnetism #physics"
+ },
+ "2026-12-19_svd.mp4": {
+  "title": "Every matrix is just rotate, stretch, rotate",
+  "ig": "Every matrix is just rotate, stretch, rotate\n\nThe singular value decomposition explained: A = U\u03a3V\u1d40.\n\n#linearalgebra #svd #singularvaluedecomposition #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "The singular value decomposition explained: A = U\u03a3V\u1d40.\n\n#shorts #linearalgebra #svd #singularvaluedecomposition #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #svd #singularvaluedecomposition #matrix"
  }
 }
