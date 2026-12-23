@@ -814,5 +814,23 @@
   "ig": "How a bike speedometer works\n\nA magnet on a spoke, a reed switch and a clock: pulses per turn plus wheel size give your speed and distance.\n\n#bike #cycling #speedometer #sensors #engineering #physics #howitworks #science #learnoninstagram",
   "yt_desc": "A magnet on a spoke, a reed switch and a clock: pulses per turn plus wheel size give your speed and distance.\n\n#shorts #bike #cycling #speedometer #sensors #engineering #physics #howitworks #science",
   "comment": "#bike #cycling #speedometer #sensors"
+ },
+ "2026-12-22_sea-waves.mp4": {
+  "title": "Why the sea has waves",
+  "ig": "Why the sea has waves\n\nWind drags the surface, the water just circles, and the energy travels thousands of kilometres until the seabed makes the wave tip over and break.\n\n#waves #ocean #sea #wind #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "Wind drags the surface, the water just circles, and the energy travels thousands of kilometres until the seabed makes the wave tip over and break.\n\n#shorts #waves #ocean #sea #wind #physics #howitworks #science",
+  "comment": "#waves #ocean #sea #wind"
+ },
+ "2026-12-22_hydro-dam.mp4": {
+  "title": "How a hydroelectric dam makes electricity",
+  "ig": "How a hydroelectric dam makes electricity\n\nHigh water stores energy, falls down the penstock, spins a turbine, and a generator turns that motion into current by induction.\n\n#hydropower #dam #renewableenergy #electricity #generator #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "High water stores energy, falls down the penstock, spins a turbine, and a generator turns that motion into current by induction.\n\n#shorts #hydropower #dam #renewableenergy #electricity #generator #physics #howitworks #science",
+  "comment": "#hydropower #dam #renewableenergy #electricity"
+ },
+ "2026-12-22_lu-decomposition.mp4": {
+  "title": "LU decomposition: A = L times U",
+  "ig": "LU decomposition: A = L times U\n\nGaussian elimination gives U, the multipliers give L. Keep both and every new right-hand side needs only two quick triangular solves.\n\n#linearalgebra #ludecomposition #gaussianelimination #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Gaussian elimination gives U, the multipliers give L. Keep both and every new right-hand side needs only two quick triangular solves.\n\n#shorts #linearalgebra #ludecomposition #gaussianelimination #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #ludecomposition #gaussianelimination #matrix"
  }
 }
