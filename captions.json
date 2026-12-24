@@ -832,5 +832,23 @@
   "ig": "LU decomposition: A = L times U\n\nGaussian elimination gives U, the multipliers give L. Keep both and every new right-hand side needs only two quick triangular solves.\n\n#linearalgebra #ludecomposition #gaussianelimination #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "Gaussian elimination gives U, the multipliers give L. Keep both and every new right-hand side needs only two quick triangular solves.\n\n#shorts #linearalgebra #ludecomposition #gaussianelimination #matrix #math #maths #engineering",
   "comment": "#linearalgebra #ludecomposition #gaussianelimination #matrix"
+ },
+ "2026-12-23_clouds-float.mp4": {
+  "title": "Why clouds float",
+  "ig": "Why clouds float\n\nA cloud is billions of tiny droplets, each sinking only millimetres per second, held up by rising warm air and constantly forming anew.\n\n#clouds #weather #meteorology #water #physics #howitworks #science #learnoninstagram",
+  "yt_desc": "A cloud is billions of tiny droplets, each sinking only millimetres per second, held up by rising warm air and constantly forming anew.\n\n#shorts #clouds #weather #meteorology #water #physics #howitworks #science",
+  "comment": "#clouds #weather #meteorology #water"
+ },
+ "2026-12-23_cats-purr.mp4": {
+  "title": "How cats purr",
+  "ig": "How cats purr\n\nA rhythmic pulse from the brain twitches the voice box about 25 times a second, so cats can purr as they breathe in and out.\n\n#cats #purring #catfacts #animals #biology #howitworks #science #learnoninstagram",
+  "yt_desc": "A rhythmic pulse from the brain twitches the voice box about 25 times a second, so cats can purr as they breathe in and out.\n\n#shorts #cats #purring #catfacts #animals #biology #howitworks #science",
+  "comment": "#cats #purring #catfacts #animals"
+ },
+ "2026-12-23_cholesky.mp4": {
+  "title": "Cholesky decomposition: A = L times L transpose",
+  "ig": "Cholesky decomposition: A = L times L transpose\n\nFor a symmetric positive definite matrix you can build a triangular L, one entry at a time, so that A = L L\u1d40. A square root for matrices, in half the work of LU.\n\n#linearalgebra #cholesky #matrix #positivedefinite #math #maths #engineering #learnoninstagram",
+  "yt_desc": "For a symmetric positive definite matrix you can build a triangular L, one entry at a time, so that A = L L\u1d40. A square root for matrices, in half the work of LU.\n\n#shorts #linearalgebra #cholesky #matrix #positivedefinite #math #maths #engineering",
+  "comment": "#linearalgebra #cholesky #matrix #positivedefinite"
  }
 }
