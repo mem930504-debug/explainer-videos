@@ -850,5 +850,23 @@
   "ig": "Cholesky decomposition: A = L times L transpose\n\nFor a symmetric positive definite matrix you can build a triangular L, one entry at a time, so that A = L L\u1d40. A square root for matrices, in half the work of LU.\n\n#linearalgebra #cholesky #matrix #positivedefinite #math #maths #engineering #learnoninstagram",
   "yt_desc": "For a symmetric positive definite matrix you can build a triangular L, one entry at a time, so that A = L L\u1d40. A square root for matrices, in half the work of LU.\n\n#shorts #linearalgebra #cholesky #matrix #positivedefinite #math #maths #engineering",
   "comment": "#linearalgebra #cholesky #matrix #positivedefinite"
+ },
+ "2026-12-24_bike-lock.mp4": {
+  "title": "How a combination bike lock works",
+  "ig": "How a combination bike lock works\n\nHow does a combination bike lock know your code? A spring, a bar and a few notches. Here's the whole trick.\n\n#bikelock #combinationlock #howitworks #mechanics #engineering #science #lock #diy #learnoninstagram",
+  "yt_desc": "How does a combination bike lock know your code? A spring, a bar and a few notches. Here's the whole trick.\n\n#shorts #bikelock #combinationlock #howitworks #mechanics #engineering #science #lock #diy",
+  "comment": "#bikelock #combinationlock #howitworks #mechanics"
+ },
+ "2026-12-24_sun-white.mp4": {
+  "title": "Why the Sun is really white",
+  "ig": "Why the Sun is really white\n\nThe Sun isn't really yellow. In space it's white. Our atmosphere paints it yellow and the sky blue.\n\n#sun #sunlight #rayleighscattering #bluesky #physics #howitworks #science #space #learnoninstagram",
+  "yt_desc": "The Sun isn't really yellow. In space it's white. Our atmosphere paints it yellow and the sky blue.\n\n#shorts #sun #sunlight #rayleighscattering #bluesky #physics #howitworks #science #space",
+  "comment": "#sun #sunlight #rayleighscattering #bluesky"
+ },
+ "2026-12-24_elementary-matrices.mp4": {
+  "title": "Elementary matrices: row operations as matrices",
+  "ig": "Elementary matrices: row operations as matrices\n\nEvery row operation is secretly a matrix multiplication, and that's why each step can be undone.\n\n#linearalgebra #elementarymatrix #rowoperations #matrix #math #maths #engineering #shear #learnoninstagram",
+  "yt_desc": "Every row operation is secretly a matrix multiplication, and that's why each step can be undone.\n\n#shorts #linearalgebra #elementarymatrix #rowoperations #matrix #math #maths #engineering #shear",
+  "comment": "#linearalgebra #elementarymatrix #rowoperations #matrix"
  }
 }
