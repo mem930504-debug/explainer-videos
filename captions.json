@@ -868,5 +868,23 @@
   "ig": "Elementary matrices: row operations as matrices\n\nEvery row operation is secretly a matrix multiplication, and that's why each step can be undone.\n\n#linearalgebra #elementarymatrix #rowoperations #matrix #math #maths #engineering #shear #learnoninstagram",
   "yt_desc": "Every row operation is secretly a matrix multiplication, and that's why each step can be undone.\n\n#shorts #linearalgebra #elementarymatrix #rowoperations #matrix #math #maths #engineering #shear",
   "comment": "#linearalgebra #elementarymatrix #rowoperations #matrix"
+ },
+ "2026-12-25_gear-shifter.mp4": {
+  "title": "How a bike gear shifter works",
+  "ig": "How a bike gear shifter works\n\nHow does a bike chain know which gear to jump to? A cable, a spring and a parallelogram, one click at a time.\n\n#bike #bicycle #gearshifter #derailleur #howitworks #mechanics #engineering #science #learnoninstagram",
+  "yt_desc": "How does a bike chain know which gear to jump to? A cable, a spring and a parallelogram, one click at a time.\n\n#shorts #bike #bicycle #gearshifter #derailleur #howitworks #mechanics #engineering #science",
+  "comment": "#bike #bicycle #gearshifter #derailleur"
+ },
+ "2026-12-25_why-we-dream.mp4": {
+  "title": "Why we dream",
+  "ig": "Why we dream\n\nWhy does your brain make dreams? Memory sorting, emotional practice and a quiet logic centre.\n\n#dreams #sleep #rem #neuroscience #brain #psychology #howitworks #science #learnoninstagram",
+  "yt_desc": "Why does your brain make dreams? Memory sorting, emotional practice and a quiet logic centre.\n\n#shorts #dreams #sleep #rem #neuroscience #brain #psychology #howitworks #science",
+  "comment": "#dreams #sleep #rem #neuroscience"
+ },
+ "2026-12-25_shear-matrix.mp4": {
+  "title": "The shear matrix",
+  "ig": "The shear matrix\n\nA shear slides layers sideways, keeps area, adds up when repeated, and can always be undone.\n\n#linearalgebra #shearmatrix #determinant #matrix #math #maths #engineering #eigenvalues #learnoninstagram",
+  "yt_desc": "A shear slides layers sideways, keeps area, adds up when repeated, and can always be undone.\n\n#shorts #linearalgebra #shearmatrix #determinant #matrix #math #maths #engineering #eigenvalues",
+  "comment": "#linearalgebra #shearmatrix #determinant #matrix"
  }
 }
