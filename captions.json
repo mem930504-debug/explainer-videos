@@ -886,5 +886,23 @@
   "ig": "The shear matrix\n\nA shear slides layers sideways, keeps area, adds up when repeated, and can always be undone.\n\n#linearalgebra #shearmatrix #determinant #matrix #math #maths #engineering #eigenvalues #learnoninstagram",
   "yt_desc": "A shear slides layers sideways, keeps area, adds up when repeated, and can always be undone.\n\n#shorts #linearalgebra #shearmatrix #determinant #matrix #math #maths #engineering #eigenvalues",
   "comment": "#linearalgebra #shearmatrix #determinant #matrix"
+ },
+ "2026-12-26_deja-vu.mp4": {
+  "title": "What causes d\u00e9j\u00e0 vu",
+  "ig": "What causes d\u00e9j\u00e0 vu\n\nWhy do you feel you have been somewhere before? A tiny memory glitch, a familiarity alarm going off by mistake.\n\n#dejavu #memory #brain #neuroscience #psychology #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do you feel you have been somewhere before? A tiny memory glitch, a familiarity alarm going off by mistake.\n\n#shorts #dejavu #memory #brain #neuroscience #psychology #howitworks #science",
+  "comment": "#dejavu #memory #brain #neuroscience"
+ },
+ "2026-12-26_side-stitch.mp4": {
+  "title": "Why running gives you a side stitch",
+  "ig": "Why running gives you a side stitch\n\nWhy does running give you a sharp pain in the side? The belly lining, the diaphragm, and what actually helps.\n\n#sidestitch #running #runningtips #diaphragm #anatomy #howitworks #science #learnoninstagram",
+  "yt_desc": "Why does running give you a sharp pain in the side? The belly lining, the diaphragm, and what actually helps.\n\n#shorts #sidestitch #running #runningtips #diaphragm #anatomy #howitworks #science",
+  "comment": "#sidestitch #running #runningtips #diaphragm"
+ },
+ "2026-12-26_markov-steady-state.mp4": {
+  "title": "Markov chains: the steady state",
+  "ig": "Markov chains: the steady state\n\nRain or shine, where does the weather settle? A Markov matrix and the eigenvector with eigenvalue 1.\n\n#linearalgebra #markovchain #eigenvalues #eigenvector #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Rain or shine, where does the weather settle? A Markov matrix and the eigenvector with eigenvalue 1.\n\n#shorts #linearalgebra #markovchain #eigenvalues #eigenvector #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #markovchain #eigenvalues #eigenvector"
  }
 }
