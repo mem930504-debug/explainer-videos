@@ -922,5 +922,23 @@
   "ig": "Matrix powers and eigenvalues\n\nMultiply by the same matrix again and again: does it explode or fade? The eigenvalues decide.\n\n#linearalgebra #eigenvalues #eigenvectors #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "Multiply by the same matrix again and again: does it explode or fade? The eigenvalues decide.\n\n#shorts #linearalgebra #eigenvalues #eigenvectors #matrix #math #maths #engineering",
   "comment": "#linearalgebra #eigenvalues #eigenvectors #matrix"
+ },
+ "2026-12-28_kettle.mp4": {
+  "title": "How a kettle switches itself off",
+  "ig": "How a kettle switches itself off\n\nHow does a kettle switch itself off? There's no computer inside. Steam rushes down a channel to a bimetallic strip: two metals that expand by different amounts, so the strip bends and snaps, clicking the power off.\n\n#kettle #bimetallicstrip #howitworks #physics #science #engineering #electricity #thermodynamics #learnoninstagram",
+  "yt_desc": "How does a kettle switch itself off? There's no computer inside. Steam rushes down a channel to a bimetallic strip: two metals that expand by different amounts, so the strip bends and snaps, clicking the power off.\n\n#shorts #kettle #bimetallicstrip #howitworks #physics #science #engineering #electricity #thermodynamics",
+  "comment": "#kettle #bimetallicstrip #howitworks #physics"
+ },
+ "2026-12-28_thunder.mp4": {
+  "title": "Why thunder comes after lightning",
+  "ig": "Why thunder comes after lightning\n\nWhy do you hear thunder after you see lightning? Light is almost instant, sound moves about 340 m/s, roughly 1 km every 3 seconds. Count the seconds, divide by 3, and you know how far away the storm is.\n\n#thunder #lightning #speedofsound #physics #weather #science #howitworks #learnoninstagram",
+  "yt_desc": "Why do you hear thunder after you see lightning? Light is almost instant, sound moves about 340 m/s, roughly 1 km every 3 seconds. Count the seconds, divide by 3, and you know how far away the storm is.\n\n#shorts #thunder #lightning #speedofsound #physics #weather #science #howitworks",
+  "comment": "#thunder #lightning #speedofsound #physics"
+ },
+ "2026-12-28_permutation-matrices.mp4": {
+  "title": "Permutation matrices",
+  "ig": "Permutation matrices\n\nPermutation matrices shuffle rows or columns without stretching anything. Their inverse is their transpose, they cycle back to the identity, and their determinant is always +1 or -1.\n\n#linearalgebra #permutationmatrix #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Permutation matrices shuffle rows or columns without stretching anything. Their inverse is their transpose, they cycle back to the identity, and their determinant is always +1 or -1.\n\n#shorts #linearalgebra #permutationmatrix #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #permutationmatrix #matrix #math"
  }
 }
