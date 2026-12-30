@@ -940,5 +940,23 @@
   "ig": "Permutation matrices\n\nPermutation matrices shuffle rows or columns without stretching anything. Their inverse is their transpose, they cycle back to the identity, and their determinant is always +1 or -1.\n\n#linearalgebra #permutationmatrix #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "Permutation matrices shuffle rows or columns without stretching anything. Their inverse is their transpose, they cycle back to the identity, and their determinant is always +1 or -1.\n\n#shorts #linearalgebra #permutationmatrix #matrix #math #maths #engineering",
   "comment": "#linearalgebra #permutationmatrix #matrix #math"
+ },
+ "2026-12-29_dark-space.mp4": {
+  "title": "Why space is black",
+  "ig": "Why space is black\n\nWhy is the sky pitch black in space even with the Sun shining? Light is invisible until it hits your eye, and with almost no air to scatter it, sunlight passes straight by. The blue sky is a gift of our atmosphere.\n\n#space #astronaut #sky #physics #lightscattering #howitworks #science #learnoninstagram",
+  "yt_desc": "Why is the sky pitch black in space even with the Sun shining? Light is invisible until it hits your eye, and with almost no air to scatter it, sunlight passes straight by. The blue sky is a gift of our atmosphere.\n\n#shorts #space #astronaut #sky #physics #lightscattering #howitworks #science",
+  "comment": "#space #astronaut #sky #physics"
+ },
+ "2026-12-29_keyboard-prediction.mp4": {
+  "title": "How phone keyboards predict your next word",
+  "ig": "How phone keyboards predict your next word\n\nHow does your phone keyboard guess your next word? Word frequencies, which words follow which, the blur of your tap on nearby keys, and a small neural network, all combined into a score.\n\n#keyboard #autocorrect #neuralnetworks #machinelearning #probability #howitworks #tech #learnoninstagram",
+  "yt_desc": "How does your phone keyboard guess your next word? Word frequencies, which words follow which, the blur of your tap on nearby keys, and a small neural network, all combined into a score.\n\n#shorts #keyboard #autocorrect #neuralnetworks #machinelearning #probability #howitworks #tech",
+  "comment": "#keyboard #autocorrect #neuralnetworks #machinelearning"
+ },
+ "2026-12-29_linear-ode.mp4": {
+  "title": "Solving x' = Ax with eigenvalues",
+  "ig": "Solving x' = Ax with eigenvalues\n\nHow do you solve x' = Ax? Split it along the eigenvectors: each part grows like e to the eigenvalue times t. The largest eigenvalue takes over, and negative eigenvalues mean decay and stability.\n\n#linearalgebra #eigenvalues #differentialequations #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "How do you solve x' = Ax? Split it along the eigenvectors: each part grows like e to the eigenvalue times t. The largest eigenvalue takes over, and negative eigenvalues mean decay and stability.\n\n#shorts #linearalgebra #eigenvalues #differentialequations #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #eigenvalues #differentialequations #matrix"
  }
 }
