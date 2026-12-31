@@ -958,5 +958,23 @@
   "ig": "Solving x' = Ax with eigenvalues\n\nHow do you solve x' = Ax? Split it along the eigenvectors: each part grows like e to the eigenvalue times t. The largest eigenvalue takes over, and negative eigenvalues mean decay and stability.\n\n#linearalgebra #eigenvalues #differentialequations #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "How do you solve x' = Ax? Split it along the eigenvectors: each part grows like e to the eigenvalue times t. The largest eigenvalue takes over, and negative eigenvalues mean decay and stability.\n\n#shorts #linearalgebra #eigenvalues #differentialequations #matrix #math #maths #engineering",
   "comment": "#linearalgebra #eigenvalues #differentialequations #matrix"
+ },
+ "2026-12-30_microwave-turntable.mp4": {
+  "title": "Why microwaves have a turntable",
+  "ig": "Why microwaves have a turntable\n\nWhy does your microwave have a spinning plate? Radio waves bounce around the metal box and form a standing wave: fixed hot spots and cold spots about 6 cm apart. The turntable carries your food through all of them so it heats evenly.\n\n#microwave #standingwaves #physics #waves #kitchenscience #howitworks #science #learnoninstagram",
+  "yt_desc": "Why does your microwave have a spinning plate? Radio waves bounce around the metal box and form a standing wave: fixed hot spots and cold spots about 6 cm apart. The turntable carries your food through all of them so it heats evenly.\n\n#shorts #microwave #standingwaves #physics #waves #kitchenscience #howitworks #science",
+  "comment": "#microwave #standingwaves #physics #waves"
+ },
+ "2026-12-30_double-rainbow.mp4": {
+  "title": "How double rainbows form",
+  "ig": "How double rainbows form\n\nHow can the sky hold two rainbows? The main bow comes from one bounce inside each raindrop. The second comes from two bounces: higher, dimmer, and with the colours flipped. Between them is a dark patch called Alexander's band.\n\n#rainbow #doublerainbow #physics #optics #weather #howitworks #science #learnoninstagram",
+  "yt_desc": "How can the sky hold two rainbows? The main bow comes from one bounce inside each raindrop. The second comes from two bounces: higher, dimmer, and with the colours flipped. Between them is a dark patch called Alexander's band.\n\n#shorts #rainbow #doublerainbow #physics #optics #weather #howitworks #science",
+  "comment": "#rainbow #doublerainbow #physics #optics"
+ },
+ "2026-12-30_zero-eigenvalue.mp4": {
+  "title": "Zero eigenvalues and invertibility",
+  "ig": "Zero eigenvalues and invertibility\n\nHow can you tell if a matrix can be undone? Check its eigenvalues. If one is zero, that direction is crushed to nothing, the plane flattens onto a line and no inverse exists. No zero eigenvalue means invertible.\n\n#linearalgebra #eigenvalues #invertible #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "How can you tell if a matrix can be undone? Check its eigenvalues. If one is zero, that direction is crushed to nothing, the plane flattens onto a line and no inverse exists. No zero eigenvalue means invertible.\n\n#shorts #linearalgebra #eigenvalues #invertible #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #eigenvalues #invertible #matrix"
  }
 }
