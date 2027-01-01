@@ -976,5 +976,23 @@
   "ig": "Zero eigenvalues and invertibility\n\nHow can you tell if a matrix can be undone? Check its eigenvalues. If one is zero, that direction is crushed to nothing, the plane flattens onto a line and no inverse exists. No zero eigenvalue means invertible.\n\n#linearalgebra #eigenvalues #invertible #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "How can you tell if a matrix can be undone? Check its eigenvalues. If one is zero, that direction is crushed to nothing, the plane flattens onto a line and no inverse exists. No zero eigenvalue means invertible.\n\n#shorts #linearalgebra #eigenvalues #invertible #matrix #math #maths #engineering",
   "comment": "#linearalgebra #eigenvalues #invertible #matrix"
+ },
+ "2026-12-31_echoes.mp4": {
+  "title": "Why you hear echoes",
+  "ig": "Why you hear echoes\n\nWhy do you hear your own voice come back from a canyon wall? Sound bounces off hard surfaces, and your brain only hears it as a separate echo if it arrives at least 0.1 seconds later. That means the wall must be 17 metres or more away.\n\n#echo #sound #physics #acoustics #waves #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do you hear your own voice come back from a canyon wall? Sound bounces off hard surfaces, and your brain only hears it as a separate echo if it arrives at least 0.1 seconds later. That means the wall must be 17 metres or more away.\n\n#shorts #echo #sound #physics #acoustics #waves #howitworks #science",
+  "comment": "#echo #sound #physics #acoustics"
+ },
+ "2026-12-31_fresnel-lens.mp4": {
+  "title": "How a Fresnel lens works",
+  "ig": "How a Fresnel lens works\n\nHow can one small lamp light up the sea for 20 miles? A Fresnel lens cuts away the heavy glass inside a thick lens and keeps only thin rings, so it bends light into one bright beam.\n\n#lighthouse #fresnellens #optics #physics #light #howitworks #science #learnoninstagram",
+  "yt_desc": "How can one small lamp light up the sea for 20 miles? A Fresnel lens cuts away the heavy glass inside a thick lens and keeps only thin rings, so it bends light into one bright beam.\n\n#shorts #lighthouse #fresnellens #optics #physics #light #howitworks #science",
+  "comment": "#lighthouse #fresnellens #optics #physics"
+ },
+ "2026-12-31_condition-number.mp4": {
+  "title": "The condition number of a matrix",
+  "ig": "The condition number of a matrix\n\nWhy do some matrices turn tiny errors into huge ones? The condition number is the biggest stretch divided by the smallest. Near 1 is safe. Enormous means the matrix is almost singular, so handle with care.\n\n#linearalgebra #conditionnumber #singularvalues #matrix #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why do some matrices turn tiny errors into huge ones? The condition number is the biggest stretch divided by the smallest. Near 1 is safe. Enormous means the matrix is almost singular, so handle with care.\n\n#shorts #linearalgebra #conditionnumber #singularvalues #matrix #math #maths #engineering",
+  "comment": "#linearalgebra #conditionnumber #singularvalues #matrix"
  }
 }
