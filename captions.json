@@ -994,5 +994,23 @@
   "ig": "The condition number of a matrix\n\nWhy do some matrices turn tiny errors into huge ones? The condition number is the biggest stretch divided by the smallest. Near 1 is safe. Enormous means the matrix is almost singular, so handle with care.\n\n#linearalgebra #conditionnumber #singularvalues #matrix #math #maths #engineering #learnoninstagram",
   "yt_desc": "Why do some matrices turn tiny errors into huge ones? The condition number is the biggest stretch divided by the smallest. Near 1 is safe. Enormous means the matrix is almost singular, so handle with care.\n\n#shorts #linearalgebra #conditionnumber #singularvalues #matrix #math #maths #engineering",
   "comment": "#linearalgebra #conditionnumber #singularvalues #matrix"
+ },
+ "2027-01-01_seismograph.mp4": {
+  "title": "How a seismograph works",
+  "ig": "How a seismograph works\n\nHow does a seismograph record an earthquake? A heavy mass on a soft spring barely moves when the ground shakes, so a pen attached to it draws the shaking as a wiggly line. The gap between the P wave and the S wave tells you how far away the quake was.\n\n#seismograph #earthquake #seismology #physics #geology #howitworks #science #learnoninstagram",
+  "yt_desc": "How does a seismograph record an earthquake? A heavy mass on a soft spring barely moves when the ground shakes, so a pen attached to it draws the shaking as a wiggly line. The gap between the P wave and the S wave tells you how far away the quake was.\n\n#shorts #seismograph #earthquake #seismology #physics #geology #howitworks #science",
+  "comment": "#seismograph #earthquake #seismology #physics"
+ },
+ "2027-01-01_ears-pop.mp4": {
+  "title": "Why your ears pop on a plane",
+  "ig": "Why your ears pop on a plane\n\nWhy do your ears pop on a plane? As the cabin pressure drops, the air trapped behind your eardrum pushes it outward. Swallowing or yawning opens the Eustachian tube for a moment, the pressures match, and the eardrum snaps back with a pop.\n\n#earspop #airplane #pressure #eustachiantube #biology #howitworks #science #learnoninstagram",
+  "yt_desc": "Why do your ears pop on a plane? As the cabin pressure drops, the air trapped behind your eardrum pushes it outward. Swallowing or yawning opens the Eustachian tube for a moment, the pressures match, and the eardrum snaps back with a pop.\n\n#shorts #earspop #airplane #pressure #eustachiantube #biology #howitworks #science",
+  "comment": "#earspop #airplane #pressure #eustachiantube"
+ },
+ "2027-01-01_cauchy.mp4": {
+  "title": "The Cauchy-Schwarz inequality",
+  "ig": "The Cauchy-Schwarz inequality\n\nWhy can a dot product never be bigger than the product of the lengths? Because it equals length times length times cosine, and cosine never exceeds 1. This is the Cauchy-Schwarz inequality, and it keeps cosine similarity between -1 and 1.\n\n#linearalgebra #cauchyschwarz #dotproduct #vectors #math #maths #engineering #learnoninstagram",
+  "yt_desc": "Why can a dot product never be bigger than the product of the lengths? Because it equals length times length times cosine, and cosine never exceeds 1. This is the Cauchy-Schwarz inequality, and it keeps cosine similarity between -1 and 1.\n\n#shorts #linearalgebra #cauchyschwarz #dotproduct #vectors #math #maths #engineering",
+  "comment": "#linearalgebra #cauchyschwarz #dotproduct #vectors"
  }
 }
